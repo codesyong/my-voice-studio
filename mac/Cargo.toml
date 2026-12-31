@@ -1,0 +1,18 @@
+[package]
+name = "voice-studio"
+version = "1.1.1"
+edition = "2021"
+
+[dependencies]
+wry = "0.58"
+tao = "0.38"
+muda = { version = "0.22", default-features = false }
+rfd = { version = "0.18", default-features = false }
+
+[features]
+selftest = []
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
