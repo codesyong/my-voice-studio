@@ -53,3 +53,7 @@ cd my-voice-studio
 ./setup.sh             # 파이썬 환경과 변환 모델 받기 (약 2.5GB)
 ./build.sh --install   # 앱을 만들어 ~/Applications 에 설치
 ```
+
+## 라이선스
+
+이 저장소의 코드는 [MIT 라이선스](LICENSE)입니다. 저작권 표시만 남기면 자유롭게 쓰고 고치고 배포할 수 있습니다. 앱에 함께 들어 있는 외부 소프트웨어는 [각자의 라이선스](THIRD_PARTY_NOTICES.md)를 따릅니다.
